@@ -39,7 +39,7 @@ real project photos and regular content.
 ## Deploy (GitHub Pages)
 Push this folder's files to the `main` branch of `kundanRJ/luxryvission_01`, then in
 GitHub: Settings → Pages → Deploy from branch → `main` / root.
-Site URL: https://kundanrj.github.io/luxryvission_01/
+Site URL: https://www.luxuryvission.com/
 
 ## Contact details used
 - Phone / WhatsApp: +91 77983 00363
